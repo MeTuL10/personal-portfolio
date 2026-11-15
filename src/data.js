@@ -463,6 +463,23 @@ export const artworks = [
     title: "Original character",
     image: "https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/6b2c4974-ca81-4587-b9c4-1f5fc20ca28f/dfxti6r-0ddc727e-2071-4dad-97d7-fae6dfd17491.png/v1/fill/w_632,h_1264,q_70,strp/first_oc_by_metalex10_dfxti6r-pre.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi82YjJjNDk3NC1jYTgxLTQ1ODctYjljNC0xZjVmYzIwY2EyOGYvZGZ4dGk2ci0wZGRjNzI3ZS0yMDcxLTRkYWQtOTdkNy1mYWU2ZGZkMTc0OTEucG5nIiwiaGVpZ2h0IjoiPD0yMDQ4Iiwid2lkdGgiOiI8PTEwMjQifV1dLCJhdWQiOlsidXJuOnNlcnZpY2U6aW1hZ2Uud2F0ZXJtYXJrIl0sIndtayI6eyJwYXRoIjoiL3dtLzZiMmM0OTc0LWNhODEtNDU4Ny1iOWM0LTFmNWZjMjBjYTI4Zi9tZXRhbGV4MTAtNC5wbmciLCJvcGFjaXR5Ijo5NSwicHJvcG9ydGlvbnMiOjAuNDUsImdyYXZpdHkiOiJjZW50ZXIifX0.hjLA3AQwyytcFYCNR2s5Uhs1QJdEPIuNzIq67OZGV1w",
     link: "https://www.deviantart.com/metalex10/art/first-OC-963796563"
+  },
+  {
+    id: 33,
+    date: "2026-11-01",
+    title: "Genshin Impact",
+    image:
+      "https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/6b2c4974-ca81-4587-b9c4-1f5fc20ca28f/dnbq328-0a395366-24bf-4a16-9d33-4442fea75d36.jpg/v1/fill/w_937,h_852,q_70,strp/genshin_impact_by_metalex10_dnbq328-pre.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi82YjJjNDk3NC1jYTgxLTQ1ODctYjljNC0xZjVmYzIwY2EyOGYvZG5icTMyOC0wYTM5NTM2Ni0yNGJmLTRhMTYtOWQzMy00NDQyZmVhNzVkMzYuanBnIiwiaGVpZ2h0IjoiPD0xNzQ2Iiwid2lkdGgiOiI8PTE5MjAifV1dLCJhdWQiOlsidXJuOnNlcnZpY2U6aW1hZ2Uud2F0ZXJtYXJrIl0sIndtayI6eyJwYXRoIjoiL3dtLzZiMmM0OTc0LWNhODEtNDU4Ny1iOWM0LTFmNWZjMjBjYTI4Zi9tZXRhbGV4MTAtNC5wbmciLCJvcGFjaXR5Ijo5NSwicHJvcG9ydGlvbnMiOjAuNDUsImdyYXZpdHkiOiJjZW50ZXIifX0.MOCUwYzS-1mmpHw4rrdAf2TMKy_goaWDuQemsItRTIo",
+    link: "https://www.deviantart.com/metalex10/art/Genshin-Impact-1410414848",
+    favourite: true,
+  },
+  {
+    id: 34,
+    date: "2026-03-20",
+    title: "Original Character",
+    image:
+      "https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/6b2c4974-ca81-4587-b9c4-1f5fc20ca28f/dnbq4sx-e0fd8de0-2a38-4e4c-9155-5dbbb363678c.jpg/v1/fill/w_1264,h_632,q_70,strp/original_character_by_metalex10_dnbq4sx-pre.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi82YjJjNDk3NC1jYTgxLTQ1ODctYjljNC0xZjVmYzIwY2EyOGYvZG5icTRzeC1lMGZkOGRlMC0yYTM4LTRlNGMtOTE1NS01ZGJiYjM2MzY3OGMuanBnIiwiaGVpZ2h0IjoiPD05NjAiLCJ3aWR0aCI6Ijw9MTkyMCJ9XV0sImF1ZCI6WyJ1cm46c2VydmljZTppbWFnZS53YXRlcm1hcmsiXSwid21rIjp7InBhdGgiOiIvd20vNmIyYzQ5NzQtY2E4MS00NTg3LWI5YzQtMWY1ZmMyMGNhMjhmL21ldGFsZXgxMC00LnBuZyIsIm9wYWNpdHkiOjk1LCJwcm9wb3J0aW9ucyI6MC40NSwiZ3Jhdml0eSI6ImNlbnRlciJ9fQ._Sqqk2wDUSPd1Q1dyUri8BWMt_f4EAV0LM_tYTAF6ok",
+    link: "https://www.deviantart.com/metalex10/art/Original-character-1410417105",
   }
 ].map((artwork) => ({
   favourite: false,
