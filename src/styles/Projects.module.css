@@ -263,6 +263,7 @@
 
 .cardFooter {
   position: absolute;
+  left: 2.2rem;
   right: 2.2rem;
   bottom: 2rem;
   z-index: 4;
@@ -273,12 +274,13 @@
 
 .projectActions {
   display: inline-flex;
+  flex-wrap: wrap;
   align-items: center;
   justify-content: flex-end;
   gap: 0.65rem;
 }
 
-.githubLink {
+.projectLink {
   display: inline-flex;
   align-items: center;
   gap: 0.65rem;
@@ -290,6 +292,7 @@
   border-radius: 0;
   background: rgba(52, 25, 102, 0.66);
   width: fit-content;
+  white-space: nowrap;
   transition:
     transform 260ms ease,
     background 260ms ease,
@@ -298,7 +301,7 @@
     color 260ms ease;
 }
 
-.githubLink:hover {
+.projectLink:hover {
   transform: translateY(-1px);
   background: rgba(133, 85, 216, 0.3);
   border-color: rgba(212, 178, 255, 0.92);
@@ -306,7 +309,12 @@
   box-shadow: 0 0 1.4rem rgba(153, 104, 255, 0.44);
 }
 
-.githubLink i {
+.projectLink:focus-visible {
+  outline: 2px solid var(--dev-accent);
+  outline-offset: 4px;
+}
+
+.projectLink i {
   font-size: 1.5rem;
 }
 
@@ -336,10 +344,17 @@
   }
 
   .cardFooter {
+    left: 1.7rem;
     right: 1.7rem;
     bottom: 1.7rem;
   }
 
+}
+
+@media (max-width: 400px) {
+  .cardBody {
+    padding-bottom: 10rem;
+  }
 }
 
 .projectsHeader {

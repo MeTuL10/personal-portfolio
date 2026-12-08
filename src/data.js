@@ -103,6 +103,33 @@ export const education = [
 export const projects = [
   {
     id: 1,
+    title: "Triangle Counting in Sublinear Settings",
+    description:
+      "Co-authored survey of approximate triangle counting in streaming and oracle settings, examining sampling algorithms, their analysis, and recent advances in sublinear graph algorithms.",
+    image: publicAsset("images/triangle-counting.svg"),
+    paper: "https://arxiv.org/abs/2612.08636",
+    tags: ["Graph Algorithms", "Survey", "arXiv"],
+  },
+  {
+    id: 2,
+    title: "Mazer Lab",
+    description:
+      "Interactive playground for configuring maze environments and simulating different reinforcement learning algorithms.",
+    image: publicAsset("images/maze.jpg"),
+    github: "https://github.com/MeTuL10/mazer-lab",
+    tags: ["RL", "Simulation"],
+  },
+  {
+    id: 3,
+    title: "Singapore HDB Rental Predictor",
+    description:
+      "Explored and compared data mining methodologies for predicting Singapore HDB rental prices.",
+    image: publicAsset("images/hdb.jpg"),
+    github: "https://github.com/MeTuL10/KDDM-project",
+    tags: ["Data Mining", "ML"],
+  },
+  {
+    id: 4,
     title: "Sentinel AI",
     description:
       "ML based threat detection system. Identify cyberattacks via email and messages.",
@@ -111,7 +138,7 @@ export const projects = [
     tags: ["ML", "Security"],
   },
   {
-    id: 2,
+    id: 5,
     title: "Portfolio Optimization",
     description:
       "Application of multiple RL models on a multi-stock trading environment to analyze performance and maximise profit.",
@@ -121,7 +148,7 @@ export const projects = [
     tags: ["RL", "Finance"],
   },
   {
-    id: 3,
+    id: 6,
     title: "Early Suicide Prediction",
     description:
       "Prediction of suicidal ideation using deep learning models and preprocessing techniques for refinement of data.",
@@ -130,7 +157,7 @@ export const projects = [
     tags: ["DL", "NLP"],
   },
   {
-    id: 4,
+    id: 7,
     title: "Online Streaming Analytics",
     description:
       "Analytics on Twitch streamers using supervised and unsupervised ML models to classify streamers and predict their growth.",
@@ -139,7 +166,7 @@ export const projects = [
     tags: ["ML", "Analytics"],
   },
   {
-    id: 5,
+    id: 8,
     title: "Diabetes Prediction App",
     description:
       "Web application deployed to AWS for predicting diabetes using a DL model.",
@@ -148,7 +175,7 @@ export const projects = [
     tags: ["DL", "AWS"],
   },
   {
-    id: 6,
+    id: 9,
     title: "Maze Escape",
     description:
       "Game developed using Unity and C# for implementing pathfinding algorithms.",
@@ -157,7 +184,7 @@ export const projects = [
     tags: ["Unity", "C#"],
   },
   {
-    id: 7,
+    id: 10,
     title: "E-Waiter",
     description:
       "Python application created using Tkinter, speech to text and MySQL.",
@@ -166,7 +193,7 @@ export const projects = [
     tags: ["Python", "NLP"],
   },
   {
-    id: 8,
+    id: 11,
     title: "Rasa Chatbot",
     description:
       "Chatbot developed using Rasa framework and deployed using Docker and GitHub Actions to Azure.",
@@ -175,7 +202,7 @@ export const projects = [
     tags: ["Rasa", "DevOps"],
   },
   {
-    id: 9,
+    id: 12,
     title: "IBM DevOps Capstone",
     description:
       "A customer account management application developed and deployed using DevOps practices, guided by IBM DevOps certification.",
@@ -184,7 +211,7 @@ export const projects = [
     tags: ["DevOps", "IBM"],
   },
   {
-    id: 10,
+    id: 13,
     title: "EZ Ticket",
     description: "RPA for booking train and flight tickets using UIPath.",
     image: publicAsset("images/rpa.jpg"),
@@ -192,7 +219,7 @@ export const projects = [
     tags: ["RPA", "UIPath"],
   },
   {
-    id: 11,
+    id: 14,
     title: "Personal Portfolio",
     description:
       "Personal portfolio website developed using HTML and CSS and deployed through GitHub.",

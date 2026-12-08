@@ -15,6 +15,11 @@ const CARD_VARIANTS = {
 };
 
 function ProjectCard({ project, index }) {
+  const actions = [
+    { href: project.github?.trim(), label: "GitHub", icon: "fa-brands fa-github" },
+    { href: project.paper?.trim(), label: "Read paper", icon: "fa-regular fa-file-lines" },
+  ].filter((action) => action.href);
+
   return (
     <motion.article
       className={styles.card}
@@ -52,22 +57,28 @@ function ProjectCard({ project, index }) {
         </div>
         <p className={styles.cardDesc}>{project.description}</p>
       </div>
-      <div className={styles.cardFooter}>
-        <div className={styles.projectActions}>
-          <motion.a
-            href={project.github}
-            target="_blank"
-            rel="noreferrer"
-            className={styles.githubLink}
-            whileHover={{ y: -2 }}
-            whileTap={{ scale: 0.97 }}
-            transition={{ type: "spring", stiffness: 400, damping: 20 }}
-          >
-            <i className="fa-brands fa-github" />
-            <span>GitHub</span>
-          </motion.a>
+      {actions.length > 0 && (
+        <div className={styles.cardFooter}>
+          <div className={styles.projectActions}>
+            {actions.map((action) => (
+              <motion.a
+                key={action.label}
+                href={action.href}
+                target="_blank"
+                rel="noreferrer"
+                className={styles.projectLink}
+                aria-label={`${action.label}: ${project.title}`}
+                whileHover={{ y: -2 }}
+                whileTap={{ scale: 0.97 }}
+                transition={{ type: "spring", stiffness: 400, damping: 20 }}
+              >
+                <i className={action.icon} aria-hidden="true" />
+                <span>{action.label}</span>
+              </motion.a>
+            ))}
+          </div>
         </div>
-      </div>
+      )}
     </motion.article>
   );
 }
